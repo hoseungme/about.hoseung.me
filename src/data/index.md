@@ -25,7 +25,7 @@
 
 <p className="experience"><a href="https://www.linkedin.com/company/mirror-browser/home">Mirror</a></p>
 <p className="experience-role">Software Engineer</p>
-<p className="experience-period">2024-04 ~ 2024-08</p>
+<p className="experience-period">2024-04 ~ 2025-08</p>
 
 - WebKit 기반 글로벌 웹 브라우저 [Mirror](https://www.mirror.work) 개발
 - [AI 브라우징 에이전트](https://youtu.be/ZwJab0mye6w?feature=shared)를 [JavaScript 코드 실행 기반으로 최적화](https://blog.hoseung.me/2026-07-25-code-execution-based-agent)하여 Tool Calling 토큰 비용 절약
