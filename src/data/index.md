@@ -40,7 +40,7 @@
 <p className="experience-period">2022-04 ~ 2024-04</p>
 
 - [유스카드](https://youtu.be/LdrSjTIRh8o?si=fv2ZLPOlpkpJEJIM), [치킨대회](https://youtu.be/kJXQZrcpNMw?si=BOaQrz4yS80nGaYK), [모의주식투자](https://youtu.be/uxJIEwMhCb0?si=M5IeP-fVOAQvAsWy), [덕질저금통](https://youtu.be/mPXaqnyDKi4?si=uNHJHmAX4U3J4xcL) 등 만 19세 미만 MAU를 120만에서 200만으로 성장시킨 프론트엔드 제품 개발
-- 카드 3D 리소스를 품질 손상 없이 21.5MB -> 1.8MB로 92% 압축하여 유저 경험과 네트워크 비용 개선
+- 카드 3D 리소스를 품질 손상 없이 최적화하여 총 용량 92% 절감 (21.5MB -> 1.8MB)
 - 디자이너와 협업해 20개 이상의 하드코딩된 UI를 JSON으로 데이터화하고, 비개발자도 프론트엔드 배포 없이 변경 사항을 즉시 반영할 수 있는 어드민 도입
 - 전사적으로 빈번하던 해외 사용자 시차 관련 장애 대응을 공론화하고, [날짜·시간 데이터에 타임존을 명시](https://blog.hoseung.me/2023-03-23-how-to-transfer-date)하는 방식을 기본 컨벤션으로 제안하여 도입
 - 네이티브 개발자와 협업해 상단 네비게이션 바 시스템을 안정화하고 독립적인 라이브러리로 개발, MAU 10만 이상의 서비스 10개에 도입하여 안정적으로 운영
