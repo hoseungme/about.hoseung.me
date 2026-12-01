@@ -19,9 +19,10 @@
 <p className="experience-period">2025-09 ~ 2026-07</p>
 
 - MAU 400만 미니앱 플랫폼 [앱인토스](https://developers-apps-in-toss.toss.im/)의 SDK·런타임·배포 시스템 등 기반 아키텍처 설계·개발 리딩
-- 미니앱 런타임 아키텍처를 재설계해 공통 로직의 OTA 업데이트가 가능한 격리 레이어를 구축하여, 빠르고 안정적인 이터레이션을 가능하게 하고 미니앱 사용 경험을 일관되게 통일
-- 수십~수백 MB 규모의 Unity WebGL 리소스를 웹뷰에 캐싱하여 게임 미니앱 재진입마다 발생하던 10초 이상의 로딩 시간 제거
-- SDK 프로젝트를 독립된 모노레포로 재구성하고, CI 실행 시간을 8분 -> 2분으로 단축, 배포·공지 프로세스 자동화
+- 미니앱 런타임 아키텍처를 재설계하여 플랫폼 공통 기능의 OTA 업데이트 도입, 제휴사의 SDK 업데이트 의존성 제거, 일관된 미니앱 사용 경험 확보
+- 제휴사의 미니앱 개발 환경을 재설계하여 기술 스택 단일화, 구조적인 보안 문제 해소, SDK 패키지 크기 98% 감소 (27MB -> 0.4MB)
+- 수십~수백 MB 규모의 Unity WebGL 리소스를 캐싱하여 게임 미니앱 재진입마다 10초 넘게 걸리던 리소스 다운로드 제거
+- SDK 프로젝트를 독립된 모노레포로 재구성하고, CI 실행 시간 75% 단축 (8분 -> 2분), 배포·공지 프로세스 자동화
 
 <p className="experience"><a href="https://www.linkedin.com/company/mirror-browser/home">Mirror</a></p>
 <p className="experience-role">Software Engineer</p>
@@ -53,7 +54,7 @@
 
 - MAU 50만 명품 이커머스 캐치패션의 프론트엔드·백엔드 개발
 - 포스트 노출 시스템을 [유저 퍼널 기반으로 재설계](https://blog.hoseung.me/2022-02-06-post-system-retrospect)하고 [검색 데이터 파이프라인을 구축](https://blog.hoseung.me/2022-02-19-dynamodb-stream-elasticsearch)하여 최종 CTA 전환율 10% 증가
-- 트리 쉐이킹이 동작하도록 [moment.js를 day.js로 마이그레이션](https://blog.hoseung.me/2022-03-13-dayjs-instead-of-momentjs)하여 JavaScript 번들 용량 30% 감소
+- 트리 쉐이킹이 동작하도록 [moment.js를 day.js로 마이그레이션](https://blog.hoseung.me/2022-03-13-dayjs-instead-of-momentjs)하여 JavaScript 번들 크기 27% 절감 (60KB -> 44KB)
 - 변경 빈도가 낮은 카테고리 API 응답을 로컬 캐싱하고 상품 리스트의 다음 페이지를 Prefetch하여 렌더링 시간 0.5초 이상 단축
 - [웹 브라우저에서 푸시 알림을 받을 수 있게](https://blog.hoseung.me/2021-11-28-web-push-notification)하고 권한 부여 플로우를 재설계하여 구독 전환율 2배 증가
 - [외부 라이브러리의 렌더링 사이클을 분석](https://blog.hoseung.me/2021-12-07-do-not-use-link)하고 [URL 상태 관리를 최적화](https://blog.hoseung.me/2021-10-09-rxjs)하여 불필요한 리렌더링 제거
